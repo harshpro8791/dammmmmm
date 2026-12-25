@@ -1,0 +1,8 @@
+{
+  "appId": "com.mastery.academy",
+  "appName": "MASTERY",
+  "webDir": "out",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}
